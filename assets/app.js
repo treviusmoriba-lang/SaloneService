@@ -59,7 +59,7 @@ if (enquiryForm) {
       return;
     }
 
-    if (!window.emailjs || EMAILJS_PUBLIC_KEY === 'Vuqmd1OjfHFfq5fQi') {
+    if (!window.emailjs || !EMAILJS_PUBLIC_KEY)  {
       feedback.textContent = 'Email is not fully configured yet. Please contact us using WhatsApp or the call button.';
       feedback.className = 'form-feedback error';
       return;
