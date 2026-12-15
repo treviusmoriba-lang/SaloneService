@@ -1,3 +1,8 @@
+![SaloneService Banner](images/Banner.png)
+
+# SaloneService – Government Service Access Platform
+
+**Government Services Made Easier for Everyone.**
 # SaloneService — Government Service Access Platform
 
 A responsive, multi-page front-end website built with **HTML5, CSS3 and vanilla JavaScript**, following the Web Design project direction.
