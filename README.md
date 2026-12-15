@@ -71,3 +71,22 @@ The contact form is switched from FormSubmit to the EmailJS browser SDK.
 - Recipient configured in EmailJS template: `manehwisdom498@gmail.com`.
 - Keep the EmailJS private key secret; it is not used in this frontend project.
 - Before publishing, verify the selected EmailJS service is the Gmail service and that the template fields are `name`, `email`, `time`, and `message`.
+## Website Screenshots
+
+### Homepage
+![SaloneService Homepage](screenshots/homepage.png)
+
+### Services Page
+![Services Page](screenshots/services.png)
+
+### Government Offices
+![Offices Page](screenshots/offices.png)
+
+### Downloads Page
+![Downloads Page](screenshots/downloads.png)
+
+### About Page
+![About Page](screenshots/about.png)
+
+### Project Wireframe
+![SaloneService Wireframe](screenshots/wireframe.png)
