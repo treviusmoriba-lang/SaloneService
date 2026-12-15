@@ -78,20 +78,20 @@ The contact form is switched from FormSubmit to the EmailJS browser SDK.
 - Before publishing, verify the selected EmailJS service is the Gmail service and that the template fields are `name`, `email`, `time`, and `message`.
 ## Website Screenshots
 
-### Homepage
-![SaloneService Homepage](screenshots/homepage.png)
+### 1. Homepage
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/homepage.png" width="100%" alt="SaloneService Homepage">
 
-### Services Page
-![Services Page](screenshots/services.png)
+### 2. Services Page
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/services.png" width="100%" alt="Services Page">
 
-### Government Offices
-![Offices Page](screenshots/offices.png)
+### 3. Government Offices
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/offices.png" width="100%" alt="Government Offices">
 
-### Downloads Page
-![Downloads Page](screenshots/downloads.png)
+### 4. Downloads Page
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/downloads.png" width="100%" alt="Downloads Page">
 
-### About Page
-![About Page](screenshots/about.png)
+### 5. About Page
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/about.png" width="100%" alt="About Page">
 
-### Project Wireframe
-![SaloneService Wireframe](screenshots/wireframe.png)
+### 6. Project Wireframe
+<img src="https://raw.githubusercontent.com/treviusmoriba-lang/SaloneService/main/screenshots/wireframe.png" width="100%" alt="Project Wireframe">
